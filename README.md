@@ -3,7 +3,7 @@
 <img width="1123" height="702" alt="hsctrk2" src="https://github.com/user-attachments/assets/b729459b-9672-4ded-ac09-ecfb2e4a27ff" />
 
 ***■ You can now save all AdLib music files in .WAV format*** <br> ***UPDATE v2.0b4 = TBS BUG FIX*** <br> <br> 
-***I am working on Alien Breed Tower Assault; it’s a significant project and takes up a lot of time. The editor project is on hold for now—no updates.
+***I am working on Alien Breed Tower Assault for WINDOWS (and ANDROID) Project; it’s a significant project and takes up a lot of time. The editor project is on hold for now—no updates.
 ; in the meantime, I have released the HSCTracker2 for Windows version.I haven’t encountered any bugs in the version 2 code yet, but if any do arise, I will provide an update later.***
 
 ________________________________________________________________________
